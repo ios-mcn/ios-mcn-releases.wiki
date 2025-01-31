@@ -19,7 +19,7 @@ This provides the complete documentation for IOS-MCN Project
 
 ### SMO Documents
 - [Installation Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/SMO/documentation/deployment.rst)
-- [Developer Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/SMO/documentation/dev-guide.md)
+- [Developer Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/SMO/documentation/developer-guide.rst)
 - [Troubleshooting Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/SMO/documentation/troubleshooting.rst)
 - [User Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/SMO/documentation/user-guide.rst)
 - [API Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/SMO/documentation/api.rst)
