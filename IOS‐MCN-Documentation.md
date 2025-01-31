@@ -11,11 +11,11 @@ This provides the complete documentation for IOS-MCN Project
 - [User Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/RAN/documentation/IOS%20MCN%20v0.1.0%20RAN%20Installation%20Guide.md)
 
 ### CORE Documents
-- [Installation Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/CORE/documentation/IOS%20MCN%20v0.1.0%20CORE%20Installation%20Guide.docx)
-- [Developer Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/CORE/documentation/IOS%20MCN%20v0.1.0%20CORE%20Developer%20Guide.docx)
-- [Troubleshooting Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/CORE/documentation/IOS%20MCN%20v0.1.0%20CORE%20Toubleshooting%20Guide.docx)
-- [User Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/CORE/documentation/IOS%20MCN%20v0.1.0%20CORE%20User%20Guide.docx)
-- [API Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/CORE/documentation/IOS%20MCN%20v0.1.0%20CORE%20API%20Guide.md)
+- [Installation Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/CORE/documentation/Installation%20Guide.md)
+- [Developer Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/CORE/documentation/Developer%20Guide.md)
+- [Troubleshooting Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/CORE/documentation/Troubleshooting%20Guide.md)
+- [User Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/CORE/documentation/User%20Guide.md)
+- [API Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/CORE/documentation/API%20Guide.md)
 
 ### SMO Documents
 - [Installation Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/SMO/documentation/deployment.rst)
