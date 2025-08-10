@@ -1,5 +1,20 @@
 Welcome to IOS-MCN Documentation.
-This provides the complete documentation for IOS-MCN Project
+This provides the complete documentation for IOS-MCN Project across various releases and also other useful resources.
+
+## IOS-MCN Agartala v0.2.0 Release Documents
+- [Release Notes](https://github.com/ios-mcn/ios-mcn-releases/releases)
+
+### RAN Documents
+- RAN UNI (RAN Unified) Documents are available [here](https://github.com/ios-mcn/ios-mcn-releases/tree/main/Agartala/v0.2.0/RAN/RAN-UNI/documentation)
+- RAN DIS (RAN Disaggregated) Documents are available [here](https://github.com/ios-mcn/ios-mcn-releases/tree/main/Agartala/v0.2.0/RAN/RAN-DIS/documentation)
+
+### CORE Documents
+- All CORE related documents are available [here](https://github.com/ios-mcn/ios-mcn-releases/tree/main/Agartala/v0.2.0/CORE/documentation)
+### SMO Documents
+- All SMO related documents are available [here](https://github.com/ios-mcn/ios-mcn-releases/tree/main/Agartala/v0.2.0/SMO/documentation)
+### IMS Documents
+- All IMS related documents are available [here](https://github.com/ios-mcn/ios-mcn-releases/tree/main/Agartala/v0.2.0/IMS/documentation)
+
 
 ## IOS-MCN Agartala v0.1.0 Release Documents
 - [Release Notes](https://github.com/ios-mcn/ios-mcn-releases/releases)
