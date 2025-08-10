@@ -17,7 +17,7 @@ This provides the complete documentation for IOS-MCN Project across various rele
 
 
 ## IOS-MCN Agartala v0.1.0 Release Documents
-- [Release Notes](https://github.com/ios-mcn/ios-mcn-releases/releases)
+- [Release Notes](https://github.com/ios-mcn/ios-mcn-releases/releases/tag/v0.1.0)
 
 ### RAN Documents
 - [Installation Guide](https://github.com/ios-mcn/ios-mcn-releases/blob/main/Agartala/v0.1.0/RAN/documentation/IOS%20MCN%20v0.1.0%20RAN%20Installation%20Guide.md)
