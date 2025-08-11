@@ -1,5 +1,7 @@
 Welcome to IOS-MCN Documentation.
-This provides the complete documentation for IOS-MCN Project across various releases and also other useful resources.
+This IOS-MCN Wiki provides the complete documentation for IOS-MCN Project across various releases and also other useful resources.
+
+In case you have any feedback or suggestions, please raise an issue [here](https://github.com/ios-mcn/ios-mcn-releases/issues)
 
 ## IOS-MCN Agartala v0.2.0 Release Documents
 - [Release Notes](https://github.com/ios-mcn/ios-mcn-releases/releases)
