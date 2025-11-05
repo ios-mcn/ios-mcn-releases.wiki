@@ -7,8 +7,8 @@ In case you have any feedback or suggestions, please raise an issue [here](https
 - [Release Notes](https://github.com/ios-mcn/ios-mcn-releases/releases)
 
 ### RAN Documents
-- RAN UNI (RAN Unified) Documents are available [here](https://github.com/ios-mcn/ios-mcn-releases/tree/main/Agartala/v0.2.0/RAN/RAN-UNI/documentation)
-- RAN DIS (RAN Disaggregated) Documents are available [here](https://github.com/ios-mcn/ios-mcn-releases/tree/main/Agartala/v0.2.0/RAN/RAN-DIS/documentation)
+- RAN UNI (RAN Unified) Documents are available [here](https://github.com/ios-mcn/ios-mcn-releases/tree/main/Agartala/v0.2.0/RAN/documentation/RAN-UNI)
+- RAN DIS (RAN Disaggregated) Documents are available [here](https://github.com/ios-mcn/ios-mcn-releases/tree/main/Agartala/v0.2.0/RAN/documentation/RAN-DIS)
 
 ### CORE Documents
 - All CORE related documents are available [here](https://github.com/ios-mcn/ios-mcn-releases/tree/main/Agartala/v0.2.0/CORE/documentation)
